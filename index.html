@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vanderful1k</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:url("background.jpg") center/cover fixed;
+    background-color:#111;
+    color:white;
+}
+
+.overlay{
+    background:rgba(0,0,0,.75);
+    min-height:100vh;
+    padding:20px;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+}
+
+.profile{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.avatar{
+    width:140px;
+    height:140px;
+    border-radius:50%;
+    border:4px solid #8f5cff;
+    object-fit:cover;
+    box-shadow:0 0 20px #8f5cff;
+}
+
+h1{
+    margin-top:15px;
+    font-size:38px;
+}
+
+.card{
+    background:#1b1827;
+    border-radius:15px;
+    padding:20px;
+    margin-bottom:20px;
+}
+
+.card h2{
+    margin-bottom:15px;
+    border-bottom:2px solid #8f5cff;
+    padding-bottom:8px;
+}
+
+.bio{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    font-size:17px;
+}
+
+.games{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
+}
+
+.game{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    background:#252238;
+    padding:12px;
+    border-radius:12px;
+}
+
+.game img{
+    width:42px;
+    height:42px;
+    border-radius:10px;
+    object-fit:cover;
+}
+
+.links{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
+}
+
+.link{
+    background:#252238;
+    padding:14px;
+    border-radius:12px;
+    display:flex;
+    align-items:center;
+    gap:12px;
+    font-size:17px;
+}
+
+.link i{
+    font-size:25px;
+    color:#8f5cff;
+}
+
+.gear{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
+}
+
+.item{
+    background:#252238;
+    padding:12px;
+    border-radius:12px;
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.item i{
+    font-size:24px;
+    color:#8f5cff;
+}
+
+@media(max-width:700px){
+
+.games,
+.links,
+.gear{
+    grid-template-columns:1fr;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+<div class="container">
+
+<div class="profile">
+
+<img src="avatar.jpg" class="avatar" alt="Avatar">
+
+<h1>Vanderful1k</h1>
+
+</div>
+
+<div class="card">
+
+<h2>BIO</h2>
+
+<div class="bio">
+
+<div>💻 Учусь на программиста</div>
+<div>💼 Работаю</div>
+<div>🏋️ Хожу в зал</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>GAMES</h2>
+
+<div class="games">
+
+<div class="game">
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/570/header.jpg" alt="Dota 2">
+Dota 2
+</div>
+
+<div class="game">
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1172470/header.jpg" alt="Apex Legends">
+Apex Legends
+</div>
+
+<div class="game">
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/578080/header.jpg" alt="PUBG">
+PUBG
+</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>LINKS</h2>
+
+<div class="links">
+
+<div class="link">
+<i class="fab fa-telegram"></i>
+@Vanderful1k
+</div>
+
+<div class="link">
+<i class="fab fa-instagram"></i>
+@vaylo.o
+</div>
+
+<div class="link">
+<i class="fab fa-playstation"></i>
+Rokito io
+</div>
+
+<div class="link">
+<i class="fab fa-steam"></i>
+Vanderful1k
+</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>GEAR</h2>
+
+<div class="gear">
+
+<div class="item">
+<i class="fas fa-mouse"></i>
+SteelSeries CS2 Dragon Lore
+</div>
+
+<div class="item">
+<i class="fas fa-headphones"></i>
+Logitech G733
+</div>
+
+<div class="item">
+<i class="fas fa-keyboard"></i>
+SteelSeries Apex Pro TKL Gen 3
+</div>
+
+<div class="item">
+<i class="fas fa-desktop"></i>
+Samsung G6
+</div>
+
+</div>
+
+</div>
+
+<!-- НОВЫЙ РАЗДЕЛ SETUP -->
+
+<div class="card">
+
+<h2>SETUP</h2>
+
+<div class="gear">
+
+<div class="item">
+<i class="fab fa-playstation"></i>
+PS5 Pro
+</div>
+
+<div class="item">
+<i class="fas fa-laptop"></i>
+ASUS TUF Gaming F16
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
